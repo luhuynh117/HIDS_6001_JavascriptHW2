@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Elena Rostova",
+    "birthYear": 1968,
+    "condition": "Hypertension",
+    "readings": [
+      {
+        "systolic": 145,
+        "diastolic": 92,
+        "heartRate": 78
+      },
+      {
+        "systolic": 138,
+        "diastolic": 88,
+        "heartRate": 74
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Marcus Vance",
+    "birthYear": 1985,
+    "condition": "Asthma",
+    "readings": [
+      {
+        "systolic": 118,
+        "diastolic": 76,
+        "heartRate": 68
+      },
+      {
+        "systolic": 122,
+        "diastolic": 79,
+        "heartRate": 72
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Priya Nair",
+    "birthYear": 1954,
+    "condition": "Type 2 Diabetes",
+    "readings": [
+      {
+        "systolic": 134,
+        "diastolic": 84,
+        "heartRate": 80
+      },
+      {
+        "systolic": 142,
+        "diastolic": 89,
+        "heartRate": 84
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "David Kim",
+    "birthYear": 1992,
+    "condition": "None",
+    "readings": [
+      {
+        "systolic": 115,
+        "diastolic": 72,
+        "heartRate": 62
+      },
+      {
+        "systolic": 117,
+        "diastolic": 74,
+        "heartRate": 64
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Sofia Morales",
+    "birthYear": 1973,
+    "condition": "Atrial Fibrillation",
+    "readings": [
+      {
+        "systolic": 150,
+        "diastolic": 95,
+        "heartRate": 96
+      },
+      {
+        "systolic": 148,
+        "diastolic": 91,
+        "heartRate": 92
+      }
+    ]
+  }
+]
